@@ -63,4 +63,14 @@ window.PROJECTS = [
     featured: false,
     published: true,
   },
+  {
+    title: '쭈일리언 UFO 마우스 커서',
+    category: 'ETC',
+    members: ['주은'],
+    description: '쭈일리언 UFO 마우스 커서 다운로드 파일 (포스타입)',
+    image: 'images/projects/스크린샷-2026-12-12-175502-mxk6lc9p.webp',
+    url: 'https://posty.pe/p0w8r11c',
+    featured: false,
+    published: true,
+  },
 ];
