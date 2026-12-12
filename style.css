@@ -309,3 +309,6 @@ a.cover:hover img { transform: scale(1.03); }
   .logo { font-size: 40px; }
   .hero-character { width: 104px; }
 }
+.footer-meta a.admin-link { color: var(--border); }
+.footer-meta a.admin-link:hover { color: var(--text-2); }
+[hidden] { display: none !important; }
