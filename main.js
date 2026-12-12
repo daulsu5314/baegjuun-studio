@@ -44,7 +44,7 @@
   function safeImage(v) {
     if (!v) return null;
     v = String(v).trim();
-    if (/^images\/[^\s"'<>]+$/.test(v)) return v;
+    if (/^images\/[^"'<>\\]+$/.test(v) && v.indexOf('..') === -1) return encodeURI(v);
     return safeUrl(v);
   }
 
