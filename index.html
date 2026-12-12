@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>baegjuun studio. — 백쭌의 작업실</title>
+  <meta name="description" content="좋아하는 마음으로 이것저것 만듭니다. 하츠투하츠 비공식 팬메이드 프로젝트 쇼룸." />
+  <meta property="og:title" content="baegjuun studio. — 백쭌의 작업실" />
+  <meta property="og:description" content="FROM HEARTS, FOR HEARTS. 좋아하는 마음으로 이것저것 만듭니다." />
+  <meta property="og:image" content="images/baegjuun-character.png" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="images/baegjuun-character.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#projects">프로젝트로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="mini-logo" href="./" aria-label="baegjuun studio. 홈">baegjuun studio<span class="dot">.</span></a>
+      <nav class="nav" aria-label="주 메뉴">
+        <a href="#projects">PROJECTS</a>
+        <a href="#about">ABOUT</a>
+        <a href="https://x.com/baegjuun" target="_blank" rel="noopener noreferrer">X ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow">INDEPENDENT CREATIVE STUDIO</p>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1 id="hero-title" class="logo">baegjuun<br />studio<span class="dot">.</span></h1>
+          <p class="hero-ko">백쭌의 작업실</p>
+          <p class="hero-intro">좋아하는 마음으로 이것저것 만듭니다.</p>
+        </div>
+        <img class="hero-character" src="images/baegjuun-character.png" alt="백쭌 프로필 캐릭터" width="314" height="329" />
+      </div>
+      <div class="strip">
+        <span>FROM HEARTS, FOR HEARTS.</span>
+        <a href="#projects">PROJECTS ↘</a>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 / PROJECT INDEX</p>
+          <h2 id="projects-title">Projects<span class="dot">.</span></h2>
+        </div>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="카테고리 필터"></div>
+        <div class="search">
+          <label class="sr-only" for="q">프로젝트 검색</label>
+          <input id="q" type="search" placeholder="프로젝트 검색" autocomplete="off" />
+          <label class="sr-only" for="member">멤버별 필터</label>
+          <select id="member"></select>
+        </div>
+      </div>
+
+            <div id="grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer id="about" class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">BAEGJUUN STUDIO<span class="dot">.</span></p>
+        <p class="footer-intro">좋아하는 마음으로 이것저것 만듭니다.</p>
+      </div>
+      <ul class="footer-meta">
+        <li>DESIGNED &amp; DEVELOPED BY BAEGJUUN.</li>
+        <li>UNOFFICIAL FANMADE STUDIO.</li>
+        <li><a href="https://x.com/baegjuun" target="_blank" rel="noopener noreferrer">X @baegjuun ↗</a></li>
+      </ul>
+      <p class="disclaimer">이 사이트는 하츠투하츠(Hearts2Hearts) 및 소속사의 공식 웹사이트가 아닌, 팬이 개인적으로 만든 비공식 팬메이드 프로젝트입니다.</p>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
