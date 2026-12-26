@@ -73,4 +73,14 @@ window.PROJECTS = [
     featured: false,
     published: true,
   },
+  {
+    title: '숭숭월드',
+    category: 'GAME',
+    members: ['에이나'],
+    description: '에이나 생일기념 숭숭월드 RPG 게임',
+    image: 'images/projects/스크린샷-2026-12-26-192045-my49r4ip.png',
+    url: 'https://soongsoongworld.vercel.app/',
+    featured: false,
+    published: true,
+  },
 ];
