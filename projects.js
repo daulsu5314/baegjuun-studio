@@ -24,6 +24,16 @@
 
 window.PROJECTS = [
   {
+    title: '숭숭월드',
+    category: 'GAME',
+    members: ['에이나'],
+    description: '에이나 생일기념 숭숭월드 RPG 게임',
+    image: 'images/projects/스크린샷-2026-12-26-192045-my49r4ip.png',
+    url: 'https://soongsoongworld.vercel.app/',
+    featured: false,
+    published: true,
+  },
+  {
     title: '쮸제비의 케이크 하우스',
     category: 'GAME',
     members: ['지우'],
@@ -70,16 +80,6 @@ window.PROJECTS = [
     description: '쭈일리언 UFO 마우스 커서 다운로드 파일 (포스타입)',
     image: 'images/projects/스크린샷-2026-12-12-175502-mxk6lc9p.webp',
     url: 'https://posty.pe/p0w8r11c',
-    featured: false,
-    published: true,
-  },
-  {
-    title: '숭숭월드',
-    category: 'GAME',
-    members: ['에이나'],
-    description: '에이나 생일기념 숭숭월드 RPG 게임',
-    image: 'images/projects/스크린샷-2026-12-26-192045-my49r4ip.png',
-    url: 'https://soongsoongworld.vercel.app/',
     featured: false,
     published: true,
   },
